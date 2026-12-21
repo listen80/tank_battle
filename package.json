@@ -1,0 +1,15 @@
+{
+  "name": "tank-battle",
+  "version": "1.0.0",
+  "private": true,
+  "description": "经典坦克大战：操控坦克闯关，重温童年街机。基于 small-canvas-game-engine",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && node tools/copy-assets.mjs",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^8.4.2"
+  }
+}
