@@ -5,7 +5,7 @@ import { dirname, join } from "node:path";
 const root = dirname(fileURLToPath(import.meta.url));
 
 // 线上引擎产物（引擎仓库 GitHub Pages）
-const ENGINE_PROD = "https://listen80.github.io/small-canvas-game-engine/engine.js";
+const ENGINE_PROD = "https://listen80.github.io/small-game-engine/engine.js";
 
 // 构建时把开发用 importmap（localhost 引擎）替换为线上引擎产物地址
 function rewriteEngineImportmap() {

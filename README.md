@@ -1,6 +1,6 @@
 # Tank Battle（坦克大战）
 
-经典坦克大战：操控坦克闯关，重温童年街机。基于 [small-canvas-game-engine](https://github.com/listen80/small-canvas-game-engine) 自研 Canvas 2D 引擎。
+经典坦克大战：操控坦克闯关，重温童年街机。基于 [small-game-engine](https://github.com/listen80/small-game-engine) 自研 Canvas 2D 引擎。
 
 ## 预览
 
@@ -27,7 +27,7 @@ tank_battle/
 
 ```bash
 # 1. 先在引擎仓库启动 dev 服务（localhost:5173）
-cd ../small-canvas-game-engine && npm install && npm run dev
+cd ../small-game-engine && npm install && npm run dev
 
 # 2. 另开终端启动本游戏
 cd ../tank_battle && npm install && npm run dev
