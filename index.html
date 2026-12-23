@@ -38,11 +38,14 @@
 </head>
 
 <body>
-  <!-- 开发环境：Engine 指向本地引擎 dev 服务；构建时由 vite.config.js 替换为引擎 Pages 产物 -->
+  <!-- 线上引擎产物（引擎仓库 GitHub Pages）；本地联调引擎 dev 时临时把 Engine 改为 http://localhost:5173/src/index.js -->
   <script type="importmap">
     {
       "imports": {
-        "Engine": "http://localhost:5173/src/index.js"
+        "Engine": "https://listen80.github.io/small-game-engine/engine.js",
+        "Data/": "./js/Data/",
+        "Com/": "./js/Com/",
+        "Scene/": "./js/Scene/"
       }
     }
   </script>

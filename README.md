@@ -26,22 +26,18 @@ tank_battle/
 ## 本地开发
 
 ```bash
-# 1. 先在引擎仓库启动 dev 服务（localhost:5173）
-cd ../small-game-engine && npm install && npm run dev
-
-# 2. 另开终端启动本游戏
 cd ../tank_battle && npm install && npm run dev
 ```
 
-开发环境 `Engine` 经 importmap 指向 `http://localhost:5173/src/index.js`；`Data/ Com/ Scene/` 前缀由 Vite 别名在构建期解析；线上由构建产物 importmap 指向引擎 Pages 单文件 `engine.js`。
+入口 `index.html` 经 importmap 指向引擎 Pages 单文件 `engine.js`，并通过前缀映射把 `Data/ Com/ Scene/` 解析到 `js/` 下对应目录；如需联调引擎源码热更新，把 importmap 中的 `Engine` 临时改为 `http://localhost:5173/src/index.js`（先在引擎仓库 `npm run dev`）。
 
 ## 构建部署
 
 ```bash
-npm run build   # 产物输出到 docs/，图片/音频随构建脚本拷贝；Engine 保持外部化
+npm run build   # 产物输出到 dist/（本地构建，不入库），图片/音频随构建脚本拷贝
 ```
 
-仓库开启 GitHub Pages（master 分支 `/docs`），即 `https://listen80.github.io/<repo>/`。
+游戏为纯 ESM 零构建运行，仓库开启 GitHub Pages（master 分支根目录），直接由根目录 `index.html` 发布，即 `https://listen80.github.io/<repo>/`。
 
 ## 操作
 
